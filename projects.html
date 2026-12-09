@@ -524,57 +524,49 @@
             <div class="project-detailed" data-category="machine-learning">
                 <div class="project-header">
                     <div>
-                        <h3>🌊 Earthquake & Tsunami Risk Modeling</h3>
-                        <p style="color: #718096; font-style: italic;">Predictive Analytics & Geospatial Analysis</p>
+                        <h3>Massachusetts Governor Analysis</h3>
+                        <p style="color: #718096; font-style: italic;">Geospatial Analysis</p>
                     </div>
                     <span class="project-category">Machine Learning</span>
                 </div>
 
                 <p class="project-description">
-                    Advanced predictive modeling system for classifying earthquake severity and assessing tsunami risk using ensemble machine learning techniques. Analyzed 700+ seismic events to develop robust classification models that help predict natural disaster outcomes and support early warning systems.
+                    Precinct-level analysis of the 2022 vs 2026 Massachusetts governor races: a reproducible Python pipeline, statistical testing, and 20+ interactive maps and charts in a shareable dashboard.
                 </p>
 
                 <div class="project-metrics">
                     <div class="metric">
-                        <span class="metric-value">92%</span>
-                        <span class="metric-label">Classification Accuracy</span>
-                    </div>
-                    <div class="metric">
-                        <span class="metric-value">700+</span>
-                        <span class="metric-label">Seismic Events Analyzed</span>
-                    </div>
-                    <div class="metric">
-                        <span class="metric-value">40%</span>
-                        <span class="metric-label">Feature Space Reduction</span>
+                        <span class="metric-value">~2400</span>
+                        <span class="metric-label">Precinct Results</span>
                     </div>
                 </div>
 
                 <div class="project-highlights">
                     <h4>Key Achievements</h4>
                     <ul>
-                        <li>Produced predictive models using ensemble methods (Random Forest, SVM) and logistic regression to classify earthquake severity and tsunami risk with 92% accuracy</li>
-                        <li>Implemented comprehensive feature engineering pipeline using RFE (Recursive Feature Elimination), RFECV, and PCA to optimize model performance</li>
-                        <li>Reduced feature space by 40% while maintaining classification accuracy through strategic dimensionality reduction techniques</li>
-                        <li>Conducted rigorous statistical testing using Chi-Square tests and Mann-Whitney U tests to validate feature importance and model assumptions</li>
-                        <li>Verified statistical relationships between earthquake magnitude and tsunami occurrence probability through A/B testing methodologies</li>
-                        <li>Developed interpretable models that provide actionable insights for disaster preparedness and early warning systems</li>
+                        <li>Produced end-to-end Python pipeline (pandas, GeoPandas) that cleaned and joined ~2,400 precinct results per election to 2,256 precinct polygons, resolving mismatched town names, split precincts and blank ward codes. Joined totals reconcile to the official figures within 0.02%.</li>
+                        <li>Validated a derived county assignment against the official town count of all 14 Massachusetts counties, adding an automated check so errors fail loudly instead of silently skewing results.</li>
+                        <li>Quantified the 2022→2026 shift with vote-weighted statistics, a bootstrap confidence interval, weighted regression with robust standard errors, and Moran's I / LISA spatial analysis (I = 0.43). The statewide margin barely moved, but a county test showed significant regional differences.</li>
+                        <li>Segmented the electorate with k-means clustering and found a split the statewide average hid: dense, strongly Democratic precincts swung about +3 points toward Democrats while suburban Democratic-leaning precincts swung about −3 points.</li>
+                        <li>Built 20+ interactive Plotly visuals, including precinct, town and county maps with layer dropdowns and hover breakdowns of every candidate's votes and %. Everything is tied together in a dashboard and two notebooks, so the whole project regenerates with python run_all.py (about 15 seconds).</li>
+                        <li>Debugged a cross-browser rendering failure by reproducing it in a headless browser and rebuilding the maps as SVG so they work offline and in sandboxed environments.</li>
                     </ul>
                 </div>
 
                 <div class="tech-stack">
                     <span class="tech-stack-label">Tech Stack:</span>
                     <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Random Forest</span>
-                    <span class="tech-tag">SVM</span>
-                    <span class="tech-tag">Logistic Regression</span>
-                    <span class="tech-tag">PCA</span>
-                    <span class="tech-tag">Feature Engineering</span>
+                    <span class="tech-tag">Pandas</span>
+                    <span class="tech-tag">GeoPandas</span>
+                    <span class="tech-tag">Geospatial Analysis</span>
+                    <span class="tech-tag">Machine Learning</span>
+                    <span class="tech-tag">Jupyter Notebook</span>
                     <span class="tech-tag">Statistical Testing</span>
                     <span class="tech-tag">Scikit-learn</span>
                 </div>
 
                 <div class="project-links">
-                    <a href="https://github.com/BenLehmann12/Earthquake-Tsunami-Project" target="_blank">View on GitHub</a>
+                    <a href="https://github.com/BenLehmann12/Analytics-Projects/tree/main/GIS%20Analytics/Massachusetts%20Election" target="_blank">View on GitHub</a>
                 </div>
             </div>
 
